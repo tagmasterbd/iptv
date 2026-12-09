@@ -1,15 +1,15 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-name="Bollywood" group-title="Hindi Movies",Bajrangi Bhaijaan (2015)
-http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/%282015%29/Bajrangi%20Bhaijaan%20%282015%29%201080p/Bajrangi%20Bhaijaan%20%282015%29%20Hindi%201080p%20BluRay%20x264%20DD5.1%20MSubs%20-%20mkvCinemas.mkv
+http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/%282015%29/Bajrangi%20Bhaijaan%20%282015%29%201080p/Bajrangi%20Bhaijaan%20%282015%29%20Hindi%201080p%20BluRay%20x264%20DD5.1%20MSubs%20-%20mkvCinema.mkv
 #EXTINF:-1 tvg-name="The Avengers (2012)" group-title="English Movies",The Avengers (2012)
-http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/Marvel%20Cinematic%20Universe-MCU%20Collection%201080p%20%5BDual%20Audio%5D/06%20-%20The%20Avengers%20%282012%29%201080p%20%5BDual%20Audio%5D/The%20Avengers%20%282012%29%201080p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-mkvC.mkv
+http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/Marvel%20Cinematic%20Universe-MCU%20Collection%201080p%20%5BDual%20Audio%5D/06%20-%20The%20Avengers%20%282012%29%201080p%20%5BDual%20Audio%5D%20BluRay%20x264%20-%20YIFY.mkv
 #EXTINF:-1 tvg-name="Bollywood" group-title="Bollywood", Veer Zara
 http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/%282004%29/Veer-Zaara%20%282004%29%201080p/Veer-Zaara%20%282004%29%20Hindi%201080p%20BluRay%20x265%20HEVC%20AAC%205.1%20MSubs%20-Natty.mkv
 #EXTINF:-1 tvg-name="Kolkata" group-title="Kolkata", Le Halua Le
 http://172.16.50.7/DHAKA-FLIX-7/Kolkata%20Bangla%20Movies/%282012%29/Paglu%202%20%282012%29%20720p/Paglu%202%20%282012%29%20-%20Upscaled.DvdRip.720p.x264-DTS-5.1-E.Sub.mkv
 #EXTINF:-1 tvg-name="Bollywood" group-title="Hindi Movies", Sanam Teri Kasam
-http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/%282016%29/Sanam%20Teri%20Kasam%20%282016%29%201080p/Sanam%20Teri%20Kasam%20%282016%29%20Hindi%201080p%20BluRay%20x264%20DD5.1%20ESub%20-%20mkvCinemas.mkv
+http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/%282016%29/Sanam%20Teri%20Kasam%20%282016%29%201080p/Sanam%20Teri%20Kasam%20%282016%29%20Hindi%201080p%20BluRay%20x264%20DD5.1%20ESub%20-%20mkvCinema.mkv
 #EXTINF:-1 tvg-name="Kolkata" group-title="Kolkata", Poran Jay Joliya Re
 http://172.16.50.7/DHAKA-FLIX-7/Kolkata%20Bangla%20Movies/%282009%29/Poran%20Jay%20Jolia%20Re%20%282009%29/Poran%20Jay%20Jolia%20Re%282009%29%201CD%20DVD%20Rip.avi
 #EXTINF:-1 tvg-name="Bollywood" group-title="Hindi", Jailer 2
@@ -19,4 +19,4 @@ https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.2025.S05E113-
 #EXTINF:-1 tvg-name="Natok" group-title="Bangla", Bachelor Point 117-120
 https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.2025.S05E117-120.Bengali.1080p.WEB-DL.x264.FlixBD.mkv
 #EXTINF:-1 tvg-name="Natok" group-title="Bangla", Bachelor Point 121-128
-https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.2025.S05.E121-E128.Bengali.1080p.WEB-DL.x264.FlixBD.mkv
+https://pub-2a17f4f1426f41ddb5392310190f7e32.r2.dev/Bachelor.Point.2025.S05.E121-E128.Bengali.1080p.WEB-DL.x264.FlixBD.mkv
